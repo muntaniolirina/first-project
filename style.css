@@ -11,21 +11,3 @@
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
   text-align: center;
 }
-
-.main {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-content: center;
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;
-  border: 20px solid black;
-}
-
-.button {
-  color: red;
-  text-decoration: underline;
-  text-transform: uppercase;
-
-}
